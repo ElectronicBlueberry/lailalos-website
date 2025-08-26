@@ -1,0 +1,41 @@
+[
+	{
+		"name": "is",
+		"negationSuffix": "not",
+		"type": "text",
+		"field": "type",
+		"mappings": {
+			"language": "lang",
+			"framework": "framework",
+			"library": "lib",
+			"package": "pkg"
+		}
+	},
+	{
+		"name": "support",
+		"negationSuffix": "not",
+		"type": "array-contains",
+		"field": "platform",
+		"mappings": {
+			"windows": "win",
+			"mac": "osx",
+			"linux": "linux"
+		}
+	},
+	{
+		"type": "text",
+		"mappings": {
+			"name": "meta.name"
+		}
+	},
+	{
+		"name": "published",
+		"type": "date-compare",
+		"suffixes": ["at", "before", "after"],
+		"field": "meta.data_published"
+	},
+	{
+		"name": "not",
+		"type": "wildcard-not"
+	}
+]

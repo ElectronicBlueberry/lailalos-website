@@ -5,11 +5,11 @@ const props = defineProps<{
 	text: string;
 }>();
 
-const testGlyph = ref<HTMLPreElement>();
+const testGlyph = useTemplateRef("test-glyph");
 
 const { width: charWidth } = useElementSize(testGlyph);
 
-const widthTester = ref<HTMLDivElement>();
+const widthTester = useTemplateRef("width-tester");
 
 const { width: availableWidth } = useElementSize(widthTester);
 
@@ -29,8 +29,8 @@ onMounted(() => {
 </script>
 
 <template>
-	<pre ref="testGlyph" class="test-glyph">A</pre>
-	<div ref="widthTester" class="width-tester" />
+	<pre ref="test-glyph" class="test-glyph">A</pre>
+	<div ref="width-tester" class="width-tester" />
 	<div class="content-wrapper">
 		<pre class="content">{{ layouted }}</pre>
 	</div>

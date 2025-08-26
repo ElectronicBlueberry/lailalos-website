@@ -5,7 +5,7 @@ import colorRemapShaderCode from "./colorRemap.fragment.glsl?raw";
 import vertexShaderCode from "./vertexShader.vertex.glsl?raw";
 import { blobParticles } from "./renderSteps/blobParticles";
 
-const pixiContainer = ref<HTMLDivElement>();
+const pixiContainer = useTemplateRef("pixi-container");
 
 onMounted(async () => {
 	const app = new Application();
@@ -34,7 +34,7 @@ onMounted(async () => {
 </script>
 
 <template>
-	<div ref="pixiContainer" />
+	<div ref="pixi-container" />
 </template>
 
 <style lang="postcss" scoped>

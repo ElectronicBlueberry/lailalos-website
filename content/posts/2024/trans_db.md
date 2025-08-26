@@ -13,6 +13,10 @@ titleImageSize:
 It features a location based geo-search and extensive administrative tools for managing the data.
 I contributed to the project from it's inception until the middle of 2024.
 
+::color-button{to="https://transdb.de" target="\_blank"}
+Trans\*DB Website
+::
+
 ![Landing page of Trans*DB](/images/posts/trans_db/screenshot.png)
 
 ## Technologies
@@ -26,6 +30,10 @@ Each new entry has it's coordinates extracted using the Open Street Maps API, th
 
 The data is user-submitted through a form, and then curated by admins.
 We have a admin-interface which offers access to the database, with an advanced [autocompleting query language](https://github.com/TransDB-de/filter-lang) I built for the project.
+
+::color-button{to="/posts/2024/filter_lang"}
+Demo for "Filter-Lang" Query Language
+::
 
 ## Design
 
